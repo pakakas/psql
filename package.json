@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/psql",
+  "version": "1.0.0",
+  "description": "PostgreSQL query tool for Pakakas ecosystem",
+  "main": "psql.ts",
+  "bin": {
+    "psql": "psql.ts"
+  },
+  "license": "ISC"
+}
